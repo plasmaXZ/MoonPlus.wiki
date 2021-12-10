@@ -17,7 +17,10 @@ The reason is that MoonPlus share the definition of some classes with MoonAdditi
 As a general rule, you can read and write all properties of any given type, but there's no guarantee that writing to a property will have noticeable effects. Some exposed properties are constantly rewritten by other internal functions of the game.
 <br>
 <br>
-**Enums can be accessed as follows: mps.enum_name.ENUM_VALUE**
+**Enums can be accessed as follows:**
+```
+enum_value = mps.enum_name.ENUM_VALUE
+```
 
 ***
 # Modules
