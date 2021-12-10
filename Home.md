@@ -8,7 +8,7 @@ local mad = require "MoonAdditions"
 local mps = require "MoonPlus"
 ```
 
-The reason is that MoonPlus share the definition of some classes with MoonAdditions under the hood - such as vector3d (CVector) - If MoonPlus were to redefine those classes as it's own userdata, it would become incompatible with MoonAdditions.
+The reason is that MoonPlus shares the definition of some classes with MoonAdditions under the hood - such as vector3d (CVector) - If MoonPlus were to redefine those classes as it's own userdata, it would become incompatible with MoonAdditions.
 
 **On the modules section, the arrow (->) indicates the base class of a given type.**
 **If a type B has as it's base class the type A, that means B contains all of A's functions and properties, and if a type C has B as it's base class, C will contain all of A's and B's functions and properties.**
