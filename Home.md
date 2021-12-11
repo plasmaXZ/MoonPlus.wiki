@@ -305,6 +305,7 @@ float = ped.health
 float = ped.max_health
 float = ped.armor
 int = ped.type
+uint = ped.active_weapon_slot
 ```
 ### Enums
 ```
