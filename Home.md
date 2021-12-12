@@ -42,30 +42,30 @@ uint = type:get_pointer()
 ***
 ## Object Types
 
-* ### [Placeable](https://github.com/plasmaXZ/MoonPlus/wiki/Placeable-Type)
+1. ### [Placeable](https://github.com/plasmaXZ/MoonPlus/wiki/Placeable-Type)
 
-* ### [Entity](https://github.com/plasmaXZ/MoonPlus/wiki/Entity-Type)
+1. ### [Entity](https://github.com/plasmaXZ/MoonPlus/wiki/Entity-Type)
 
-* ### [Physical](https://github.com/plasmaXZ/MoonPlus/wiki/Physical-Type)
+1. ### [Physical](https://github.com/plasmaXZ/MoonPlus/wiki/Physical-Type)
 
-* ### [Vehicle](https://github.com/plasmaXZ/MoonPlus/wiki/Vehicle-Type)
+1. ### [Vehicle](https://github.com/plasmaXZ/MoonPlus/wiki/Vehicle-Type)
 
-* ### [Transmission](https://github.com/plasmaXZ/MoonPlus/wiki/Transmission-Type)
+1. ### [Transmission](https://github.com/plasmaXZ/MoonPlus/wiki/Transmission-Type)
 
-* ### [Gear](https://github.com/plasmaXZ/MoonPlus/wiki/Gear-Type)
+1. ### [Gear](https://github.com/plasmaXZ/MoonPlus/wiki/Gear-Type)
 
-* ### [Sound](https://github.com/plasmaXZ/MoonPlus/wiki/Sound-Type)
+1. ### [Sound](https://github.com/plasmaXZ/MoonPlus/wiki/Sound-Type)
 
-* ### [Vehicle Audio](https://github.com/plasmaXZ/MoonPlus/wiki/Vehicle-Audio-Type)
+1. ### [Vehicle Audio](https://github.com/plasmaXZ/MoonPlus/wiki/Vehicle-Audio-Type)
 
-* ### [Ped](https://github.com/plasmaXZ/MoonPlus/wiki/Ped-Type)
+1. ### [Ped](https://github.com/plasmaXZ/MoonPlus/wiki/Ped-Type)
 
-* ### [Game Settings](https://github.com/plasmaXZ/MoonPlus/wiki/Game-Settings-Type)
+1. ### [Game Settings](https://github.com/plasmaXZ/MoonPlus/wiki/Game-Settings-Type)
 
-* ### [Weather](https://github.com/plasmaXZ/MoonPlus/wiki/Weather-Type)
+1. ### [Weather](https://github.com/plasmaXZ/MoonPlus/wiki/Weather-Type)
 
-* ### [Weapon](https://github.com/plasmaXZ/MoonPlus/wiki/Weapon-Object)
+1. ### [Weapon](https://github.com/plasmaXZ/MoonPlus/wiki/Weapon-Object)
 
-* ### [Simplex Noise](https://github.com/plasmaXZ/MoonPlus/wiki/Simplex-Noise-Object)
+1. ### [Simplex Noise](https://github.com/plasmaXZ/MoonPlus/wiki/Simplex-Noise-Object)
 
-* ### [Gaussian Distribution](https://github.com/plasmaXZ/MoonPlus/wiki/Gaussian-Object)
+1. ### [Gaussian Distribution](https://github.com/plasmaXZ/MoonPlus/wiki/Gaussian-Object)
