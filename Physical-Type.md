@@ -1,4 +1,4 @@
-### Physical -> Entity
+_**Physical -> Entity**_
 ### General functions
 ```
 physical = mps.physical.from_memory(uint address)
