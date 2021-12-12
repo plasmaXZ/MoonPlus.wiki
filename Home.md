@@ -19,7 +19,7 @@ As a general rule, you can read and write all properties of any given type, but 
 <br>
 **Enums can be accessed as follows:**
 ```
-enum_value = mps.enum_name.ENUM_VALUE
+enum_value = mps.enum_name.ENUM_FIELD
 ```
 
 ***
