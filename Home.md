@@ -42,27 +42,27 @@ uint = type:get_pointer()
 ***
 ## Object Types
 
-1. ### [Placeable](https://github.com/plasmaXZ/MoonPlus/wiki/Placeable-Type)
+1. ### [Placeable](https://github.com/plasmaXZ/MoonPlus/wiki/Placeable-Object)
 
-1. ### [Entity](https://github.com/plasmaXZ/MoonPlus/wiki/Entity-Type)
+1. ### [Entity](https://github.com/plasmaXZ/MoonPlus/wiki/Entity-Object)
 
-1. ### [Physical](https://github.com/plasmaXZ/MoonPlus/wiki/Physical-Type)
+1. ### [Physical](https://github.com/plasmaXZ/MoonPlus/wiki/Physical-Object)
 
-1. ### [Vehicle](https://github.com/plasmaXZ/MoonPlus/wiki/Vehicle-Type)
+1. ### [Vehicle](https://github.com/plasmaXZ/MoonPlus/wiki/Vehicle-Object)
 
-1. ### [Transmission](https://github.com/plasmaXZ/MoonPlus/wiki/Transmission-Type)
+1. ### [Transmission](https://github.com/plasmaXZ/MoonPlus/wiki/Transmission-Object)
 
-1. ### [Gear](https://github.com/plasmaXZ/MoonPlus/wiki/Gear-Type)
+1. ### [Gear](https://github.com/plasmaXZ/MoonPlus/wiki/Gear-Object)
 
-1. ### [Sound](https://github.com/plasmaXZ/MoonPlus/wiki/Sound-Type)
+1. ### [Sound](https://github.com/plasmaXZ/MoonPlus/wiki/Sound-Object)
 
-1. ### [Vehicle Audio](https://github.com/plasmaXZ/MoonPlus/wiki/Vehicle-Audio-Type)
+1. ### [Vehicle Audio](https://github.com/plasmaXZ/MoonPlus/wiki/Vehicle-Audio-Object)
 
-1. ### [Ped](https://github.com/plasmaXZ/MoonPlus/wiki/Ped-Type)
+1. ### [Ped](https://github.com/plasmaXZ/MoonPlus/wiki/Ped-Object)
 
-1. ### [Game Settings](https://github.com/plasmaXZ/MoonPlus/wiki/Game-Settings-Type)
+1. ### [Game Settings](https://github.com/plasmaXZ/MoonPlus/wiki/Game-Settings-Object)
 
-1. ### [Weather](https://github.com/plasmaXZ/MoonPlus/wiki/Weather-Type)
+1. ### [Weather](https://github.com/plasmaXZ/MoonPlus/wiki/Weather-Object)
 
 1. ### [Weapon](https://github.com/plasmaXZ/MoonPlus/wiki/Weapon-Object)
 
