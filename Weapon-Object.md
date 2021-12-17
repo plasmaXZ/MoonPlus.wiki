@@ -26,7 +26,7 @@ weapon = mps.weapon.from_ped(uint ped_ptr, uint weapon_slot)
 
 weapon:reload(uint owner_address)
 bool = weapon:is_two_handed()
-bool = weapon:fire_sniper(int creator_address, int victim_address, vector3d target)
+bool = weapon:fire_sniper(uint creator_address, uint victim_address, vector3d target)
 bool = weapon:fire_area_effect(uint firing_entity_ptr, vector3d origin, uint target_ptr, vector3d target
 bool = weapon:fire_instant_hit_from_car(uint vehicle_ptr, bool left_side, bool right_side)
 ```
