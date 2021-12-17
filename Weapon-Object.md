@@ -19,7 +19,7 @@ uint = mps.get_spas_pellets_count()
 mps.set_spas_pellets_count(uint count)
 
 float = mps.get_pellets_collision_scale()
-mps.set_pellets_collision_scale(float count)
+mps.set_pellets_collision_scale(float scale)
 
 weapon = mps.weapon.from_memory(uint address)
 weapon = mps.weapon.from_ped(uint ped_ptr, uint weapon_slot)
